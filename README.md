@@ -2,6 +2,17 @@
 
 A hands-on workshop that starts from a single containerized API and progressively builds a full-stack, AI-powered banking assistant on **Azure Container Apps**.
 
+> [!NOTE]
+> The code used in this workshop is mainly reused from the repository below, significantly modified and adapted.
+> 
+> Source: agent-openai-python-banking-assistant
+> 
+> Author: Azure-Samples
+> 
+> URL: https://github.com/Azure-Samples/agent-openai-python-banking-assistant
+> 
+> License: MIT License
+
 ## Prerequisites
 
 | Tool | Install |
